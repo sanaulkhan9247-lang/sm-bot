@@ -30,7 +30,7 @@ class Handler(BaseHTTPRequestHandler):
         self.send_response(200)
         self.end_headers()
         self.wfile.write(b"Bot is alive")
-    def log_message(self, *args):
+def log_message(self, *args):
         pass
 
 def run_web():
