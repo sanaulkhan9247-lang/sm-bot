@@ -33,7 +33,7 @@ class Handler(BaseHTTPRequestHandler):
 def log_message(self, *args):
         pass
 
-def run_web():
+dXYZ CHEATSef run_web():
     port = int(os.environ.get("PORT", 10000))
     HTTPServer(("0.0.0.0", port), Handler).serve_forever()
 
