@@ -1,7 +1,7 @@
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import Application, CommandHandler, CallbackQueryHandler, ContextTypes
 
-TOKEN = "9004351281:AAG8RlSHqbXOp71LAMZlgFFxxIl_s2ILmbE"
+TOKEN = "9004351281:AAEYoBFGI8lM-cN5OJFZr5hAr5PjndMY6sA"
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     text = (
